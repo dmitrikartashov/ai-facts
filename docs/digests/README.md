@@ -1,0 +1,19 @@
+# Weekday AI digests
+
+Weekday learning digests from the AI News bot, one Markdown file per day.
+
+| Date | Title | Tags |
+| --- | --- | --- |
+| 2026-11-19 | [AI digest: Thursday, Nov 19, 2026](./2026-11-19.md) | knowledge-distillation, long-context, gemini |
+| 2026-11-20 | [AI digest: Friday, Nov 20, 2026](./2026-11-20.md) | lora, speech-to-text, open-weights |
+| 2026-11-23 | [AI digest: Monday, Nov 23, 2026](./2026-11-23.md) | quantization, document-parsing, ocr |
+| 2026-11-24 | [AI digest: Tuesday, Nov 24, 2026](./2026-11-24.md) | rag, vector-databases |
+| 2026-11-25 | [AI digest: Wednesday, Nov 25, 2026](./2026-11-25.md) | speculative-decoding, video-generation |
+| 2026-11-26 | [AI digest: Thursday, Nov 26, 2026](./2026-11-26.md) | agents, tool-calling, text-to-speech |
+| 2026-11-27 | [AI digest: Friday, Nov 27, 2026](./2026-11-27.md) | mcp, embeddings |
+| 2026-11-30 | [AI digest: Monday, Nov 30, 2026](./2026-11-30.md) | fine-tuning, sft |
+| 2026-12-01 | [AI digest: Tuesday, Dec 1, 2026](./2026-12-01.md) | embeddings, image-generation |
+| 2026-12-02 | [AI digest: Wednesday, Dec 2, 2026](./2026-12-02.md) | evals, inference-api |
+| 2026-12-03 | [AI digest: Thursday, Dec 3, 2026](./2026-12-03.md) | structured-outputs, web-scraping |
+| 2026-12-04 | [AI digest: Friday, Dec 4, 2026](./2026-12-04.md) | context-windows, reranking, rag |
+
