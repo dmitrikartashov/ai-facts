@@ -16,4 +16,4 @@ Weekday learning digests from the AI News bot, one Markdown file per day.
 | 2026-12-02 | [AI digest: Wednesday, Dec 2, 2026](./2026-12-02.md) | evals, inference-api |
 | 2026-12-03 | [AI digest: Thursday, Dec 3, 2026](./2026-12-03.md) | structured-outputs, web-scraping |
 | 2026-12-04 | [AI digest: Friday, Dec 4, 2026](./2026-12-04.md) | context-windows, reranking, rag |
-
+| 2026-12-07 | [AI digest: Monday, Dec 7, 2026](./2026-12-07.md) | guardrails, web-search |
