@@ -18,3 +18,4 @@ Weekday learning digests from the AI News bot, one Markdown file per day.
 | 2026-12-04 | [AI digest: Friday, Dec 4, 2026](./2026-12-04.md) | context-windows, reranking, rag |
 | 2026-12-07 | [AI digest: Monday, Dec 7, 2026](./2026-12-07.md) | guardrails, web-search |
 | 2026-12-08 | [AI digest: Tuesday, Dec 8, 2026](./2026-12-08.md) | chunking, rag, talking-avatars |
+| 2026-12-09 | [AI digest: Wednesday, Dec 9, 2026](./2026-12-09.md) | reasoning-models, thinking-budgets, code-sandboxes |
