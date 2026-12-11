@@ -20,3 +20,4 @@ Weekday learning digests from the AI News bot, one Markdown file per day.
 | 2026-12-08 | [AI digest: Tuesday, Dec 8, 2026](./2026-12-08.md) | chunking, rag, talking-avatars |
 | 2026-12-09 | [AI digest: Wednesday, Dec 9, 2026](./2026-12-09.md) | reasoning-models, thinking-budgets, code-sandboxes |
 | 2026-12-10 | [AI digest: Thursday, Dec 10, 2026](./2026-12-10.md) | sampling, temperature, llm-observability |
+| 2026-12-11 | [AI digest: Friday, Dec 11, 2026](./2026-12-11.md) | attention, model-routing |
