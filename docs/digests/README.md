@@ -25,3 +25,4 @@ Weekday learning digests from the AI News bot, one Markdown file per day.
 | 2026-12-15 | [AI digest: Tuesday, Dec 15, 2026](./2026-12-15.md) | prompt-injection, ai-security, serverless-inference |
 | 2026-12-16 | [AI digest: Wednesday, Dec 16, 2026](./2026-12-16.md) | kv-cache, fast-inference |
 | 2026-12-17 | [AI digest: Thursday, Dec 17, 2026](./2026-12-17.md) | hallucinations, browser-agents |
+| 2026-12-18 | [AI digest: Friday, Dec 18, 2026](./2026-12-18.md) | agent-memory, web-grounding |
