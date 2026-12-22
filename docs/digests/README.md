@@ -27,3 +27,4 @@ Weekday learning digests from the AI News bot, one Markdown file per day.
 | 2026-12-17 | [AI digest: Thursday, Dec 17, 2026](./2026-12-17.md) | hallucinations, browser-agents |
 | 2026-12-18 | [AI digest: Friday, Dec 18, 2026](./2026-12-18.md) | agent-memory, web-grounding |
 | 2026-12-21 | [AI digest: Monday, Dec 21, 2026](./2026-12-21.md) | multi-agent, agent-orchestration, tool-auth |
+| 2026-12-22 | [AI digest: Tuesday, Dec 22, 2026](./2026-12-22.md) | hybrid-search, pgvector, postgres |
