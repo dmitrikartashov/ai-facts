@@ -31,3 +31,4 @@ Weekday learning digests from the AI News bot, one Markdown file per day.
 | 2026-12-23 | [AI digest: Wednesday, Dec 23, 2026](./2026-12-23.md) | durable-execution, ai-agents, temporal |
 | 2026-12-24 | [AI digest: Thursday, Dec 24, 2026](./2026-12-24.md) | llm-as-a-judge, voice-agents, livekit |
 | 2026-12-25 | [AI digest: Friday, Dec 25, 2026](./2026-12-25.md) | rlvr, post-training, batch-api |
+| 2026-12-28 | [AI digest: Monday, Dec 28, 2026](./2026-12-28.md) | context-compaction, ai-agents, replicate |
